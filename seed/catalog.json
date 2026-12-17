@@ -1,0 +1,13 @@
+{
+	"_comment": "Справочник товаров и их карточек на площадках. В рабочей системе приходит из учётной системы (МойСклад, 1С) и из API площадок.",
+	"products": [
+		{ "sku": "A-001", "name": "Товар А", "listings": [
+			{ "marketplace": "ozon", "external_id": "1874051234", "offer_id": "A-001" },
+			{ "marketplace": "wb",   "external_id": "245117890",  "offer_id": "A-001" }
+		] },
+		{ "sku": "B-001", "name": "Товар Б", "listings": [
+			{ "marketplace": "ozon", "external_id": "1874051877", "offer_id": "B-001" },
+			{ "marketplace": "wb",   "external_id": "245118342",  "offer_id": "B-001" }
+		] }
+	]
+}

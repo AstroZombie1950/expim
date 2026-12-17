@@ -1,0 +1,20 @@
+# ─────────────────────────────────────────────
+#  EXPIM — прототип. Закрыт от поисковиков целиком.
+# ─────────────────────────────────────────────
+# Заголовок действует на всё внутри папки — HTML, JSON, картинки.
+# В robots.txt раздел намеренно НЕ закрыт: Disallow не дал бы роботу
+# зайти и увидеть noindex, и уже найденный адрес мог бы висеть в выдаче.
+<IfModule mod_headers.c>
+	Header always set X-Robots-Tag "noindex, nofollow, noarchive"
+</IfModule>
+
+DirectoryIndex index.php
+Options -Indexes
+
+# Код, база, тесты, исходники данных — наружу не отдаются ничем.
+# 404, а не 403: не подтверждаем, что такие папки есть.
+RedirectMatch 404 ^/expim/(app|data|tests|sql|seed|mock|docs)(/|$)
+RedirectMatch 404 /\.(git|github|gitignore|htaccess)
+<FilesMatch "\.(sqlite|sqlite-journal|key|lock|log|md|json)$">
+	Require all denied
+</FilesMatch>

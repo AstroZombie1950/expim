@@ -1,0 +1,12 @@
+{
+	"result": {
+		"accruals_for_sale": 5400,
+		"sale_commission": -570,
+		"processing_and_delivery": -220,
+		"refunds_and_cancellations": 0,
+		"services_amount": 0,
+		"compensation_amount": 0,
+		"money_transfer": 0,
+		"others_amount": 0
+	}
+}

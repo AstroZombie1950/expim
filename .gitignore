@@ -1,0 +1,10 @@
+# Рантайм: песочницы гостей, эталонная база, ключ шифрования, логи
+/data/*
+!/data/.htaccess
+!/data/.gitkeep
+
+.DS_Store
+.idea/
+.vscode/
+*.log
+/tests/_tmp/

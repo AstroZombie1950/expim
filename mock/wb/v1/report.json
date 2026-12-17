@@ -1,0 +1,36 @@
+[
+	{
+		"realizationreport_id": 290011234,
+		"rrd_id": 1300001,
+		"srid": "d1f4a9c2e07b4c55b8f3.0.0",
+		"nm_id": 245117890,
+		"sa_name": "A-001",
+		"subject_name": "Товар А",
+		"doc_type_name": "Продажа",
+		"supplier_oper_name": "Продажа",
+		"rr_dt": "2026-12-06",
+		"sale_dt": "2026-12-06T10:15:42",
+		"quantity": 1,
+		"retail_price_withdisc_rub": 1500,
+		"ppvz_sales_commission": 150,
+		"ppvz_for_pay": 1350,
+		"delivery_rub": 0
+	},
+	{
+		"realizationreport_id": 290011234,
+		"rrd_id": 1300002,
+		"srid": "d1f4a9c2e07b4c55b8f3.0.0",
+		"nm_id": 245117890,
+		"sa_name": "A-001",
+		"subject_name": "Товар А",
+		"doc_type_name": "",
+		"supplier_oper_name": "Логистика",
+		"rr_dt": "2026-12-06",
+		"sale_dt": "2026-12-06T10:15:42",
+		"quantity": 0,
+		"retail_price_withdisc_rub": 0,
+		"ppvz_sales_commission": 0,
+		"ppvz_for_pay": 0,
+		"delivery_rub": 50
+	}
+]
